@@ -1,0 +1,67 @@
+name: vision_verse
+description: "Vision Verse - Voice-first AI assistant for blind and visually impaired users."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Camera
+  camera: ^0.11.0+2
+
+  # Permissions
+  permission_handler: ^11.3.1
+
+  # Speech recognition and TTS
+  speech_to_text: ^6.6.0
+  flutter_tts: ^3.8.5
+
+  # ML Kit OCR (on-device, works offline after first use)
+  google_mlkit_text_recognition: ^0.13.1
+
+  # ML Kit Object Detection (on-device)
+  google_mlkit_object_detection: ^0.13.1
+
+  # ML Kit Image Labeling — 400+ specific labels (works with commons 0.8.x)
+  google_mlkit_image_labeling: ^0.12.1
+
+  # ML Kit Face Detection (on-device) — for face enrollment and recognition
+  google_mlkit_face_detection: ^0.11.0
+
+  # Image handling
+  image: ^4.2.0
+  path_provider: ^2.1.4
+
+  # Local storage
+  shared_preferences: ^2.3.3
+
+  # Utilities
+  path: ^1.9.0
+  uuid: ^4.5.1
+  intl: ^0.19.0
+
+  # HTTP for General Voice Assistant (Wikipedia API — free, no key)
+  http: ^1.2.2
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  mockito: ^5.4.4
+  build_runner: ^2.4.13
+  path_provider_platform_interface: ^2.1.2
+  plugin_platform_interface: ^2.1.8
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/models/
